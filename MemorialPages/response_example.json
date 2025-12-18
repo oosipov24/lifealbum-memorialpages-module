@@ -1,0 +1,20 @@
+[
+    {
+        "mp_id": 316248,
+        "keeper_id": 2,
+        "status": "private",
+        "reports_count": 0,
+        "storage_used": 0,
+        "qr_code": "qr-codes/316248.png",
+        "users_assigned_to_mp": 2
+    },
+    {
+        "mp_id": 316249,
+        "keeper_id": 1,
+        "status": "public",
+        "reports_count": 0,
+        "storage_used": 36346221,
+        "qr_code": "qr-codes/316249.png",
+        "users_assigned_to_mp": 0
+    }
+]

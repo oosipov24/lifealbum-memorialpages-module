@@ -1,0 +1,8 @@
+use App\Http\Controllers\MemorialPagesController;
+
+Route::group(['prefix' => '{locale}', 'where' => ['locale' => 'en|lt|lv|ru']], function () {
+    Route::group(['middleware' => ['auth', 'admin'], 'prefix' => '/admin'], function () {
+        Route::get('/memorial-pages', [MemorialPagesController::class, 'list'])
+            ->name('admin.memorial_pages.list');
+    });
+});
